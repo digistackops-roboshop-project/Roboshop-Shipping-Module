@@ -1,4 +1,3 @@
-<img width="285" height="24" alt="image" src="https://github.com/user-attachments/assets/d34ccf56-2061-42ae-9263-b15cdac678b0" />
 # Shipping Module Setup
 
 Shipping service is responsible for finding the distance of the package to be shipped and calculate the price based on that.
